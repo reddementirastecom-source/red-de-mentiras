@@ -426,4 +426,5 @@ h1, h2, h3, p { margin: 0; }
 
 .cast__photo--img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 0; background: none; }
 .video-link { display: flex; justify-content: center; padding: 48px 0; }
-.btn--big { padding: 18px 36px; font-size: 18px; }
+.btn--big { padding: 18px 36px; font-size: 18px; 
+rgba(94, 231, 255, 0.25);}
